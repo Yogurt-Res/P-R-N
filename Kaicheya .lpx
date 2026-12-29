@@ -1,0 +1,20 @@
+#!name=Kaicheya Play Set
+#!desc=Kaicheya Play Domain Direct Connection and Specified DNS Resolution
+#!author = Yogurt
+#!icon=https://raw.githubusercontent.com/cc63/ICON/main/icons/SuanNai.png
+#!date = 2026-12-29 13:38:00
+
+[Rule]
+DOMAIN-SUFFIX,xn--vhq3x51dn9bivas49nfps.com,DIRECT
+DOMAIN-SUFFIX,zshtys888.com,DIRECT
+DOMAIN-SUFFIX,kainal.com,DIRECT
+
+[Host]
+hsydbbkbf.xn--vhq3x51dn9bivas49nfps.com = server:"https://dns.alidns.com/dns-query,https://dns.pub/dns-query,system"
+byteplusplay.xn--vhq3x51dn9bivas49nfps.com = server:"https://dns.alidns.com/dns-query,https://dns.pub/dns-query,system"
+gbbkblj.xn--vhq3x51dn9bivas49nfps.com = server:"https://dns.alidns.com/dns-query,https://dns.pub/dns-query,system"
+xn--vhq3x51dn9bivas49nfps.com = server:"https://dns.alidns.com/dns-query,https://dns.pub/dns-query,system"
+vod.api.zshtys888.com = server:"https://dns.alidns.com/dns-query,https://dns.pub/dns-query,system"
+appimage.kainal.com = server:"https://dns.alidns.com/dns-query,https://dns.pub/dns-query,system"
+kainal.com = server:"https://dns.alidns.com/dns-query,https://dns.pub/dns-query,system"
+zshtys888.com = server:"https://dns.alidns.com/dns-query,https://dns.pub/dns-query,system"
