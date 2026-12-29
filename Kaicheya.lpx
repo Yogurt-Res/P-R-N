@@ -5,6 +5,8 @@
 #!date=2026-12-29 17:54:00
 
 [Rule]
+# > Kaicheya Play Node Set
+#IP-CIDR,43.136.81.215,REJECT
 DOMAIN-SUFFIX,xn--vhq3x51dn9bivas49nfps.com,DIRECT
 DOMAIN-SUFFIX,zshtys888.com,DIRECT
 DOMAIN-SUFFIX,kainal.com,DIRECT
@@ -16,3 +18,8 @@ xn--vhq3x51dn9bivas49nfps.com = server:"https://dns.alidns.com/dns-query,https:/
 zshtys888.com = server:"https://dns.alidns.com/dns-query,https://dns.pub/dns-query,system"
 *.kainal.com = server:"https://dns.alidns.com/dns-query,https://dns.pub/dns-query,system"
 kainal.com = server:"https://dns.alidns.com/dns-query,https://dns.pub/dns-query,system"
+
+# --------------------------------
+#AND,((NOT,((GEOIP,cn))),(PROTOCOL,QUIC)),REJECT
+#AND,((PROTOCOL,QUIC),(NOT,((OR,((GEOIP,CN),(DOMAIN-SUFFIX,cn)))))),REJECT
+# --------------------------------
